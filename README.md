@@ -1,1 +1,5 @@
-# Books related to the tech area.
+# TECH BOOKS FOR PEOPLE WHO NEED
+
+*Are you stuck in tech?*
+
+
